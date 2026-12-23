@@ -1,6 +1,7 @@
 # GhoolGate
 
 <p align="center">
+  <img src="assets/icon.jpg" alt="GhoolGate icon" width="140"/>
   <b>HosseinghoolVPN — کلاینت VPN سریع، امن و بدون حساب کاربری برای اندروید</b><br/>
   <sub>Fast, secure, account-less VPN client for Android</sub>
 </p>
