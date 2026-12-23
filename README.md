@@ -14,7 +14,7 @@
 **GhoolGate** کلاینت VPN اختصاصی اندروید برای سرویس **HosseinghoolVPN** است. برنامه کامل روی گوشی شما کار می‌کند، به هیچ حسابی در سرور وابسته نیست و همه داده‌های مسیریابی و امنیتی را همراه خود دارد. نسخه فعلی: **3.9.30**.
 
 ### دانلود
-آخرین نسخه APK از بخش [Releases](../../releases) دانلود کنید.
+دانلود مستقیم: [GhoolGate_3.9.30_arm64-v8a.apk](https://github.com/GhoolGate/GhoolGate/releases/latest)
 
 - فایل: `GhoolGate_3.9.30_arm64-v8a.apk`
 - حجم: ۳۲٬۵۰۰٬۶۲۰ بایت
@@ -48,7 +48,7 @@
 **GhoolGate** is the dedicated Android VPN client for **HosseinghoolVPN**. It runs fully on your device, needs no server-side account, and ships with everything it needs. Current version: **3.9.30**.
 
 ### Download
-Get the latest APK from [Releases](../../releases).
+Direct download: [GhoolGate_3.9.30_arm64-v8a.apk](https://github.com/GhoolGate/GhoolGate/releases/latest)
 
 - File: `GhoolGate_3.9.30_arm64-v8a.apk`
 - Size: 32,500,620 bytes
